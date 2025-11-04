@@ -1,0 +1,7 @@
+M Core Solutions Backup - Thu Aug 21 23:19:50 CEST 2025
+Backup sadrži:
+- Sve src datoteke (komponente, stranice, hooks, utils)
+- Konfiguracijske datoteke (package.json, tailwind, vite, typescript)
+- Public direktorij (slike, favicon, itd.)
+- Aplikacija bez sustava prevoda (samo hrvatski jezik)
+- Funkcionalna aplikacija s uspješnim build-om

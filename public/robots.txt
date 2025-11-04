@@ -1,0 +1,22 @@
+User-agent: *
+Allow: /
+
+# Specific crawling instructions for better SEO
+Crawl-delay: 1
+
+# Sitemap location
+Sitemap: https://mcore-solutions.com/sitemap.xml
+
+# Block access to admin areas (if any)
+Disallow: /admin/
+Disallow: /.env
+Disallow: /api/
+
+# Allow all important pages for SEO
+Allow: /services
+Allow: /about
+Allow: /portfolio
+Allow: /pricing
+Allow: /contact
+Allow: /seo
+Allow: /maintenance
